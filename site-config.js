@@ -10,7 +10,7 @@ window.SITE_CONFIG = Object.freeze({
   description: '这件作品以程序化建模重现“多重力错视空间”：楼梯、拱门、阳台与居民在三个方向同时生长。它不是一段预先录好的动画，而是一座每次打开都会重新生成的三维城市。',
   tags: ['3D 交互', '程序生成', '数字艺术', '手机体验'],
   theme: 'paper',
-  publicUrl: 'https://wlh555.github.io/vertigo-city-showcase/',
+  publicUrl: 'https://wlh555.github.io/vertigo-city-showcase/classic.html',
   translations: {
     en: {
       title: 'City of Vertigo',
@@ -21,5 +21,6 @@ window.SITE_CONFIG = Object.freeze({
     }
   }
 });
+
 
 

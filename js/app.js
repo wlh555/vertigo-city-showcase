@@ -1,4 +1,4 @@
-import { vertigoApp, THEMES } from './scene.js';
+import { vertigoApp, THEMES } from './classic-city.js';
 import { createAmbientMusicController } from './music.js';
 
 const STORAGE_KEYS = {
@@ -821,3 +821,4 @@ function boot() {
 }
 
 boot();
+
