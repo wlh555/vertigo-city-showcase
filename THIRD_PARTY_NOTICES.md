@@ -29,3 +29,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## fi4cr/vertigo-city
+
+Upstream repository: https://github.com/fi4cr/vertigo-city
+
+No license file or SPDX license declaration was found in the upstream repository when reviewed. The 3D scene core in this project is adapted from that upstream code. It is not covered by the MIT license above. Obtain explicit permission from the upstream author before public, commercial, or redistributed use.
